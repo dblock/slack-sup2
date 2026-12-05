@@ -17,6 +17,7 @@ describe SlackSup::Commands::Demote do
 
   context 'channel' do
     include_context 'channel'
+
     let!(:user2) { Fabricate(:user, channel:) }
 
     context 'as admin' do
