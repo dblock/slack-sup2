@@ -2,6 +2,7 @@ require 'spec_helper'
 
 describe Stats do
   include_context 'subscribed team'
+
   let(:stats) { TeamStats.new(team) }
 
   it 'reports counts' do

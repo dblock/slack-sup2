@@ -8,6 +8,7 @@ end
 
 RSpec.shared_context 'channel' do
   include_context 'subscribed team'
+
   let!(:channel) { Fabricate(:channel, channel_id: 'channel', sup_wday: Date::MONDAY, sup_followup_wday: Date::THURSDAY) }
 end
 
