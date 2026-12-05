@@ -17,6 +17,7 @@ describe SlackSup::Commands::Promote do
 
   context 'channel' do
     include_context 'channel'
+
     let!(:user2) { Fabricate(:user, channel:) }
 
     context 'as admin' do
