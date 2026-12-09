@@ -1,5 +1,6 @@
 ### Changelog
 
+* 2026/12/09: Respond to unsupported HTTP methods with a quiet 405 and stop reporting Grape 4xx client errors (`405`, `Not Found`, parameter validation) to New Relic - [@dblock](https://github.com/dblock), [@Claude](https://claude.com/claude-code).
 * 2026/11/20: Update rack to 3.2.9 - [@dblock](https://github.com/dblock), [#161](https://github.com/dblock/slack-sup2/pull/161).
 * 2026/11/20: Upgrade Ruby to 4.0.10 and update dependencies to their latest minor versions, leaving Stripe dependencies unchanged - [@dblock](https://github.com/dblock), [#160](https://github.com/dblock/slack-sup2/pull/160).
 * 2026/10/25: Upgrade slack-ruby-bot-server to 2.3.0 and rack-server-pages to 0.3.0, version local website assets, and centrally configure revalidating HTML and generated CSS caching while preserving subscription, credit-card, and Google Calendar flows - [@dblock](https://github.com/dblock), [@Copilot](https://github.com/apps/copilot-swe-agent), [#150](https://github.com/dblock/slack-sup2/pull/150).
